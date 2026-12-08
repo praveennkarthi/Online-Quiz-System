@@ -84,5 +84,3 @@ The project uses MySQL. Connection details are read from the `.env` file in `qui
 | `Can't connect to MySQL server` | Start the MySQL80 service in Windows Services |
 | `No module named 'dotenv'` or `pymysql` | Run `python -m pip install -r requirements.txt` |
 
-## Author
-Praveen K
